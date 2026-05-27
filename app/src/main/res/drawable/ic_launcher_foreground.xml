@@ -1,0 +1,70 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Notebook Paper Backdrop (Slight Rotated Sheet) -->
+    <path
+        android:fillColor="#FCF7F0"
+        android:strokeColor="#26211E"
+        android:strokeWidth="1.5"
+        android:pathData="M30 24 L78 22 C81 22, 83 24, 83 27 L81 81 C81 84, 79 86, 76 86 L28 84 C25 84, 23 82, 23 79 L25 29 C25 26, 27 24, 30 24 Z" />
+    
+    <!-- Bottom effect binder page line shadows -->
+    <path
+        android:strokeColor="#A78274"
+        android:strokeWidth="1"
+        android:pathData="M31 87 L78 89 M34 91 L80 92" />
+
+    <!-- Notebook Paper Horizontal Lines -->
+    <path
+        android:strokeColor="#827670"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.3"
+        android:pathData="M30 40 H76 M30 52 H76 M30 64 H76 M30 76 H76" />
+
+    <!-- Binder Spirals (Top Rings) -->
+    <!-- Ring 1 -->
+    <path
+        android:strokeColor="#26211E"
+        android:strokeWidth="1.5"
+        android:pathData="M35 18 C35 15, 39 15, 39 18 C39 21, 35 21, 35 18 Z" />
+    <!-- Ring 2 -->
+    <path
+        android:strokeColor="#26211E"
+        android:strokeWidth="1.5"
+        android:pathData="M52 18 C52 15, 56 15, 56 18 C56 21, 52 21, 52 18 Z" />
+    <!-- Ring 3 -->
+    <path
+        android:strokeColor="#26211E"
+        android:strokeWidth="1.5"
+        android:pathData="M69 18 C69 15, 73 15, 73 18 C73 21, 69 21, 69 18 Z" />
+
+    <!-- Pencil Checklist Handdrawn Square -->
+    <path
+        android:strokeColor="#26211E"
+        android:strokeWidth="2.5"
+        android:pathData="M40 44 L56 42 Q58 42, 58 44 L56 60 Q56 62, 54 62 L38 60 Q38 58, 38 56 Z" />
+    <!-- Overlay loose sketch loop overlap -->
+    <path
+        android:strokeColor="#26211E"
+        android:strokeWidth="1.5"
+        android:pathData="M37 42 C42 41, 54 41, 59 43" />
+
+    <!-- Hand-drawn Checkmark in Green -->
+    <path
+        android:strokeColor="#5A7D5E"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M43 51 L48 56 L55 45" />
+
+    <!-- Visual pencil scribble lines near the note -->
+    <path
+        android:strokeColor="#A78274"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M61 46 H71 M61 54 H67" />
+
+</vector>
